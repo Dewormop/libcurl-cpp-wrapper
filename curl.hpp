@@ -73,6 +73,8 @@ namespace Curl {
             return result;
         }
 
+        ~LibraryInfo() { this->cleanup(); }
+
         void cleanup() {
             if (this->is_initialized) {
                 curl_global_cleanup();
